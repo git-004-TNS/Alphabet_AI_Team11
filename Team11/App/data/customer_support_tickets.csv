@@ -1,0 +1,52 @@
+| Case Number |Product Version | Case Description | Case Status |
+| --- | --- | --- | --- |
+| LKR-59318 | 26 | Scheduled PDF emails omit two visual tiles that render normally in the live dashboard. | Unresolved |
+| LKR-59319 | 25 | Scheduled email deliveries clip a single-value KPI tile when schedules overlap at the top of the hour. | Investigating |
+| LKR-59320 | 24 | Scheduled dashboard exports show empty chart boxes for a map visualization connected to warehouse tables. | Unresolved |
+| LKR-59321 | 26 | Scheduled PDF deliveries drop a bar chart tile while interactive dashboard viewing shows full data. | Resolved |
+| LKR-59322 | 26 | Scheduled reports miss two tiles on high-density dashboards during morning batch runs. | Unresolved |
+| LKR-59323 | 24 | Scheduled PDF exports omit pivot table rows and leave a chart panel blank. | Unresolved |
+| LKR-59324 | 26 | Scheduled dashboard deliveries intermittently leave a scatter plot blank in emailed PDFs. | Investigating |
+| LKR-59325 | 26 | Scheduled PDF snapshots drop a funnel chart that loads properly in manual browser sessions. | Unresolved |
+| LKR-59326 | 24 | Scheduled email deliveries omit two tiles when underlying tables refresh near schedule time. | Unresolved |
+| LKR-59327 | 26 | Scheduled PDF exports show blank spaces where custom scorecards are placed on the dashboard. | Resolved |
+| LKR-59328 | 25 | Scheduled dashboard deliveries drop a line chart during peak morning reporting hours. | Unresolved |
+| LKR-59329 | 24 | Scheduled PDF reports omit a regional table tile while live dashboard views work normally. | Investigating |
+| LKR-59330 | 26 | Scheduled email deliveries show blank tiles for blended data sources in PDF attachments. | Unresolved |
+| LKR-59331 | 25 | Scheduled PDF exports drop a cohort retention tile when sent to distribution lists. | Unresolved |
+| LKR-59332 | 24 | Scheduled dashboard deliveries omit a heatmap tile in emailed PDF reports. | Resolved |
+| LKR-59333 | 26 | Scheduled PDF deliveries miss two tiles on dashboards with heavy aggregation queries. | Unresolved |
+| LKR-59334 | 25 | Scheduled email exports leave a stacked bar tile blank while browser view renders cleanly. | Investigating |
+| LKR-59335 | 24 | Scheduled PDF reports drop a summary card tile in automated daily deliveries. | Unresolved |
+| LKR-59336 | 26 | Scheduled dashboard deliveries omit two tiles during morning schedule spikes. | Unresolved |
+| LKR-59337 | 25 | Scheduled PDF exports show blank tiles for a combo chart on weekly reports. | Resolved |
+| LKR-59338 | 24 | Scheduled email deliveries omit a geo bubble chart that displays fine in Looker. | Unresolved |
+| LKR-59339 | 26 | Scheduled PDF deliveries miss a time-series chart when query execution runs slow. | Investigating |
+| LKR-59340 | 25 | Scheduled PDF exports drop two tiles on dashboards with multiple cross-filters. | Unresolved |
+| LKR-59341 | 24 | Scheduled email deliveries show a blank scorecard tile in exported PDFs. | Unresolved |
+| LKR-59342 | 26 | Scheduled PDF reports omit a pie chart tile during scheduled email runs. | Resolved |
+| LKR-59343 | 25 | Scheduled dashboard deliveries drop two tiles when generating large multi-page PDFs. | Unresolved |
+| LKR-59344 | 24 | Scheduled PDF exports leave a pivot table blank while live view shows all rows. | Investigating |
+| LKR-59345 | 26 | Scheduled email deliveries omit a gauge tile in scheduled PDF attachments. | Unresolved |
+| LKR-59346 | 25 | Scheduled PDF reports drop two tiles during scheduled morning runs. | Unresolved |
+| LKR-59347 | 24 | Scheduled dashboard deliveries show blank tiles for a waterfall chart in PDFs. | Resolved |
+| LKR-59348 | 26 | Scheduled PDF exports omit a column chart tile when data source refreshes late. | Unresolved |
+| LKR-59349 | 25 | Scheduled email deliveries drop a scorecard tile in automated PDF exports. | Investigating |
+| LKR-59350 | 24 | Scheduled PDF deliveries omit two tiles on dashboards with complex calculated fields. | Unresolved |
+| LKR-59351 | 26 | Scheduled PDF reports leave a treemap tile blank in scheduled email outputs. | Unresolved |
+| LKR-59352 | 25 | Scheduled dashboard deliveries omit a line chart tile during morning batch exports. | Resolved |
+| LKR-59353 | 24 | Scheduled PDF exports drop two tiles when schedules run at 8:00 AM IST. | Unresolved |
+| LKR-59354 | 26 | Scheduled email deliveries show a blank table tile in exported PDF reports. | Investigating |
+| LKR-59355 | 25 | Scheduled PDF deliveries omit a scatter chart tile in daily email reports. | Unresolved |
+| LKR-59356 | 24 | Scheduled PDF exports drop two tiles during scheduled morning email deliveries. | Unresolved |
+| LKR-59357 | 26 | Scheduled email deliveries leave a bar chart tile blank in exported PDFs. | Resolved |
+| LKR-59358 | 25 | Scheduled PDF reports omit a time-series chart when queries time out. | Unresolved |
+| LKR-59359 | 24 | Scheduled PDF deliveries miss two tiles on multi-widget dashboards. | Unresolved |
+| LKR-59360 | 26 | Scheduled email deliveries show a blank scorecard tile in PDF exports. | Investigating |
+| LKR-59361 | 25 | Scheduled PDF exports drop a map tile during weekly scheduled deliveries. | Unresolved |
+| LKR-59362 | 24 | Scheduled dashboard deliveries omit a pivot table tile in emailed PDFs. | Resolved |
+| LKR-59363 | 24 | Scheduled PDF exports drop two tiles during scheduled morning email deliveries. | Unresolved |
+| LKR-59364 | 24 | Scheduled PDF exports drop two tiles during scheduled morning email deliveries. | Unresolved |
+| LKR-59365 | 24 | Scheduled PDF exports drop two tiles during scheduled morning email deliveries. | Unresolved |
+| LKR-59366 | 24 | Scheduled PDF exports drop two tiles during scheduled morning email deliveries. | Unresolved |
+| LKR-59367 | 24 | Scheduled PDF exports drop two tiles during scheduled morning email deliveries. | Unresolved |
